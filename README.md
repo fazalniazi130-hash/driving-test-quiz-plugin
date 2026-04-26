@@ -1,35 +1,44 @@
-# driving-test-quiz-plugin
-This plugin helps create driving theory quizzes. Learn more at https://trafficsignstest.com/
 # 🚦 Driving Test Quiz Plugin
 
-A simple and powerful quiz plugin designed to help users practice driving theory tests and traffic signs online.
+A simple, lightweight, and powerful quiz plugin designed to help users practice driving theory tests and learn traffic signs online.
 
-This plugin is ideal for websites that provide driving test preparation, learner quizzes, or traffic sign education.
+This plugin is ideal for driving schools, learner drivers, and educational platforms.
+
+---
+
+## 🌐 Live Demo
+
+👉 [View GitHub Demo](https://fazalniazi130-hash.github.io/driving-test-quiz-plugin/)
+
+👉 [Practice Driving Test Online](https://trafficsignstest.com)
 
 ---
 
 ## 🔥 Features
 
 - Create unlimited driving theory quizzes
-- Multiple choice questions support
-- Traffic signs based questions
-- User-friendly interface
-- Lightweight and fast performance
-- Easy integration with any website
+- Multiple choice questions (MCQs)
+- Traffic signs based learning
+- Fast and lightweight performance
+- Easy to integrate and customize
+- Beginner-friendly structure
 
 ---
 
-## 🌐 Live Demo
+## 🎯 Use Cases
 
-👉 https://trafficsignstest.com
+Perfect for:
 
-Practice real driving theory tests and improve your knowledge of traffic signs.
+- Driving test preparation websites  
+- Traffic sign learning platforms  
+- Online quiz systems  
+- Educational websites  
 
 ---
 
 ## 📸 Screenshots
 
-_Add screenshots of your plugin here (recommended for better engagement)_
+_Add plugin screenshots here to increase trust and engagement_
 
 ---
 
